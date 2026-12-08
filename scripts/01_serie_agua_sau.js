@@ -228,7 +228,7 @@ Map.addLayer(frecuencia, {min: 0, max: 100, palette: ['ffffcc', '41b6c4', '081d5
 // ===== 8. EXPORTAR LA SERIE ==================================================
 // Tasks → Run. Después: subir el CSV como asset.
 Export.table.toDrive({
-  collection: serieAgua, description: 'serie_agua_sau', folder: 'APAIT', fileFormat: 'CSV',
+  collection: validas, description: 'serie_agua_sau', folder: 'APAIT', fileFormat: 'CSV',
   selectors: ['fecha', 'ha_agua', 'fraccion_valida']
 });
 if (EXPORTAR_POR_ANIO) {
